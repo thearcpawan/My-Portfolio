@@ -104,7 +104,7 @@ async def index(request: Request):
         "role": "AI/ML Student & RAG Systems Builder",
         "location": "Amsterdam, Netherlands",
         "university": "Amsterdam University of Applied Sciences",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/pawandeep-singh-1835763b5/",
         "github": "https://github.com/thearcpawan",
         "email": "Thepawandeepsingh4@gmail.com",
         "skills": SKILLS,
